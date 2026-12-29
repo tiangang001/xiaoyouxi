@@ -10,7 +10,8 @@ html,body{margin:0;position:fixed;inset:0;overflow:hidden;background:#151c22;tou
 main{position:absolute;left:50%;top:50%;width:408px;height:800px;overflow:hidden;box-shadow:0 0 60px #0009;isolation:isolate;--ink:#502621;--acc:#ba371e}
 main[data-k="1"]{--ink:#153f38;--acc:#166e64}
 main[data-k="2"]{--ink:#142d3c;--acc:#a64120}
-canvas{width:408px;height:800px;touch-action:none}
+canvas{display:block;width:408px;height:800px;touch-action:none}
+main{overflow:clip}
 button{font:inherit;cursor:pointer;border:1.5px solid #f6cc82;background:linear-gradient(#fff8dd,#ffda91);color:var(--ink);font-weight:bold;line-height:1.2;border-radius:14px;min-height:47px;box-shadow:0 4px 0 #200a0c88,inset 0 0 0 2px #fffa;touch-action:manipulation}
 button:active{translate:0 2px}button:disabled{opacity:.56}button.hot{background:linear-gradient(#ffffff24,#0001),var(--acc);color:#fff2bc;box-shadow:0 4px 0 #240d0980,inset 0 0 0 2px #ffe79c33}
 button small{display:block;font:13px Wen;margin-top:3px}
